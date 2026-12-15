@@ -1,5 +1,6 @@
 # Market Pulse Tracker
 [![Python Tests](https://github.com/Milanvenkateshbawu/market-pulse-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Milanvenkateshbawu/market-pulse-tracker/actions/workflows/ci.yml)
+
 A lightweight Python REST API and CLI for tracking live crypto prices and managing target price alerts using **FastAPI**, **Typer**, **HTTPX**, and **SQLite**.
 
 ## Features
